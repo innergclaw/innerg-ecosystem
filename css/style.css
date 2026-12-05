@@ -1221,3 +1221,8 @@ a {
     cursor: auto;
   }
 }
+
+/* Shared INNERG INTEL sidebar (hub-nav.js): keep the fixed top nav clear of the sidebar on desktop. */
+@media (min-width: 960px) {
+  html.ig-has-nav:not(.ig-drawer-only) .nav { left: var(--ig-side-w); width: auto; right: 0; }
+}
